@@ -453,7 +453,7 @@ function printable() {
     const rest = ["play", "skip"].filter((verdict) => of(verdict).length).map((verdict) => `<p class="muted"><b>${t(`v_${verdict}`)}:</b> ${of(verdict).map((name) => `${name} ★${RATE[name]}`).join(", ")}</p>`).join("");
     return `<section><h2>${genLabel(level)} · ${t(`g${level.id}h`)}</h2><p>${t(plan.tip ?? `g${level.id}t`)}</p>${heroes || `<p>💰 ${t("save")}</p>`}${rest}</section>`;
   }).join("");
-  return `<h1>${t("title")} · ${t("end")}</h1><p class="muted">ONE · arobld00.github.io/one-heroes</p><p>${choices}</p>${sections}<p class="muted">${t("pos")} ${t("note")}</p><p class="muted">${t("fans")}</p>`;
+  return `<h1>${t("title")} · ${t("end")}</h1><p class="muted">ONE · arobld00.github.io/kingshot-hero-planner</p><p>${choices}</p>${sections}<p class="muted">${t("pos")} ${t("note")}</p><p class="muted">${t("fans")}</p>`;
 }
 
 function homeScreen() {
